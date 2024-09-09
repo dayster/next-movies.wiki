@@ -1,3 +1,3 @@
-_Home
-_About
-_Contact
+* _Home
+* _About
+* _Contact
