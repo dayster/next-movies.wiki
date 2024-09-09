@@ -1,4 +1,4 @@
-_Home
-_About
-_Contact
+* Home
+* About
+* Contact
 
