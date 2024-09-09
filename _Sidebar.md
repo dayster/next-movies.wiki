@@ -1,4 +1,4 @@
 * Home
-* About
+[About](https://github.com/dayster/next-movies/wiki/About)
 * Contact
 
